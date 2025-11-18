@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="https://emojiisland.com/cdn/shop/products/Dog_Emoji_grande.png?v=1571606065"
+    />
+    <title>狗狗年齡計算機 - 基於AAHA科學標準</title>
+    <link rel="stylesheet" href="all.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="avatar-container" id="avatar-container">
+          <img
+            id="avatar-img"
+            src="https://media.istockphoto.com/id/1347108405/zh/%E5%90%91%E9%87%8F/cute-border-collie-dog-cartoon-vector-illustration.jpg?s=612x612&w=0&k=20&c=YlTOO0LyFWsLz_UYC6h1qAJTH8FlI13Merjpz_uXJ2k="
+            alt="狗狗頭像"
+          />
+          <div class="avatar-overlay">點擊更換頭像</div>
+        </div>
+        <div class="header-icon">🐕</div>
+        <h1>狗狗年齡計算機</h1>
+        <p>基於 AAHA 科學標準</p>
+      </div>
+
+      <div class="content">
+        <div class="input-section">
+          <div class="input-group">
+            <label for="dogname">
+              <span class="label-icon">🐾</span>
+              狗狗名字
+            </label>
+            <input
+              type="text"
+              id="dogname"
+              placeholder="例如：小白、Lucky..."
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="birthdate">
+              <span class="label-icon">🎂</span>
+              出生日期
+            </label>
+            <input type="date" id="birthdate" max="" />
+          </div>
+
+          <div class="input-group">
+            <label for="size">
+              <span class="label-icon">📏</span>
+              體型分類
+            </label>
+            <select id="size">
+              <option value="small">小型犬 (< 9 kg)</option>
+              <option value="medium">中型犬 (9-23 kg)</option>
+              <option value="large">大型犬 (23-41 kg)</option>
+              <option value="giant">巨型犬 (> 41 kg)</option>
+            </select>
+          </div>
+
+          <div class="button-group">
+            <button class="calculate-btn" onclick="calculate()">
+              💖 計算年齡
+            </button>
+            <button class="clear-btn" onclick="clearData()">🗑️ 清除資料</button>
+          </div>
+
+          <div class="message" id="message"></div>
+        </div>
+
+        <div class="results" id="results"></div>
+      </div>
+    </div>
+
+    <script src="all.js"></script>
+  </body>
+</html>
